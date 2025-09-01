@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GoVista-Agencies</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Quicksand:wght@300..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Caprasimo&family=Dosis:wght@200..800&display=swap"
+        rel="stylesheet" />
+
+    <!-- AOS CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+    <style>
+        /* Reset and base */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+
+            
+        }
+
+        body {
+            font-family: "Josefin Sans", sans-serif;
+           background: #833AB4;
+            background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+            background-repeat: no-repeat;
+            background-size: cover;
+            color: #000;
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            padding: 20px 40px;
+            width: 90%;
+            align-items: center;
+            position: relative;
+            margin: 0 auto;
+        }
+
+        .logo-text {
+            margin-left: 4%;
+            font-family: "Dancing Script", cursive;
+            font-size: 40px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .logo1 {
+            color: rgb(255, 255, 255);
+            font-size: 50px;
+        }
+
+        .logo2 {
+            font-size: 30px;
+            font-family: cursive;
+            color: black;
+        }
+
+        ul.nav-links {
+            margin-left: 5%;
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            flex-wrap: nowrap;
+            overflow-x: hidden;
+        }
+
+        ul.nav-links li a {
+            text-decoration: none;
+            color: black;
+            font-size: 18px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            white-space: nowrap;
+            transition: color 0.3s, transform 0.2s;
+        }
+
+        ul.nav-links li a:hover {
+            transform: scale(1.2);
+            color: red;
+        }
+
+        /* Hamburger for small screens */
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 28px;
+            cursor: pointer;
+            color: black;
+            margin-right: 10px;
+        }
+
+        /* Hero section */
+        .center.bg {
+            background-image: url(https://img.freepik.com/premium-vector/airplane-flying-sky_34103-280.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            min-height: 400px;
+            width: 90%;
+            margin: 20px auto;
+            border-radius: 10px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.8);
+            font-size: 50px;
+            text-align: center;
+        }
+
+        .center.bg form {
+            margin-top: 20px;
+        }
+
+        select.search,
+        button.button1 {
+            margin-top: 20px;
+            height: 49px;
+            font-size: 16px;
+            padding: 0 15px;
+            border-radius: 20px;
+            border: 2px solid gray;
+            box-shadow: 3px 2px 10px black;
+            font-family: cursive;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        select.search {
+            color: black;
+            width: 200px;
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            background: white url('data:image/svg+xml;utf8,<svg fill="none" height="24" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 12 15 18 9"/></svg>') no-repeat right 10px center;
+            background-size: 18px 18px;
+        }
+
+        select.search:hover,
+        button.button1:hover {
+            transform: scale(1.05);
+        }
+
+        button.button1 {
+            width: 60px;
+            background-color: lightblue;
+            box-shadow: 3px 2px 10px black;
+        }
+
+        button.button1:hover {
+            background-color: aqua;
+            transform: scale(1.1);
+        }
+
+        /* Trending Section */
+        .trending-div {
+            max-width: 900px;
+            margin: 40px auto;
+            text-align: center;
+        }
+
+        .trending-p {
+            font-family: "Josefin Sans", sans-serif;
+            font-size: 30px;
+            text-shadow: 5px 5px 10px gray;
+            margin-bottom: 0.2em;
+        }
+
+        .trending-span {
+            color: red;
+            font-family: "Josefin Sans", sans-serif;
+        }
+
+        .trending-subtitle {
+            color: gray;
+            font-size: 20px;
+            margin-bottom: 30px;
+            font-family: "Josefin Sans", sans-serif;
+        }
+
+        .trending-cards {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            position: relative;
+            flex: 1 1 400px;
+            max-width: 450px;
+            height: 300px;
+            border-radius: 15px;
+            box-shadow: 5px 5px 10px black;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .card p {
+            position: absolute;
+            bottom: 10px;
+            left: 20px;
+            font-size: 30px;
+            font-weight: bold;
+            color: white;
+            text-shadow: 4px 4px 8px black;
+            margin: 0;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        /* Box 3 (Region Highlights) */
+        .b3 {
+            display: flex;
+            gap: 30px;
+            max-width: 1300px;
+            margin: 60px auto;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .b3-div {
+            position: relative;
+            flex: 1 1 300px;
+            max-width: 450px;
+        }
+
+        .b3img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 5px 5px 10px black;
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+
+        .b3img:hover {
+            transform: scale(1.05);
+        }
+
+        .absolute-p {
+            position: absolute;
+            color: white;
+            text-shadow: 5px 5px 10px black;
+            font-size: 24px;
+            font-weight: bold;
+            bottom: 20px;
+            left: 20px;
+        }
+
+        /* Box 4 (Category Selection) */
+        .box4-section {
+            max-width: 900px;
+            margin: 60px auto;
+            text-align: left;
+            padding: 0 20px;
+        }
+
+        .box4-section p.trending-p {
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .box4-section p.subtext {
+            color: gray;
+            font-size: 20px;
+            font-family: Josefin Sans, sans-serif;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .radio-div2 {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .radio-div {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s, border-radius 0.3s, border 0.2s;
+            user-select: none;
+        }
+
+        .radio-div i {
+            font-size: 22px;
+            min-width: 28px;
+            color: #333;
+        }
+
+        .radio-div label {
+            font-size: 22px;
+        }
+
+        .radio-div:hover {
+            border-radius: 30px;
+            background-color: rgb(197, 196, 196);
+        }
+
+        .radio-div:active {
+            border: 2px solid rgb(238, 54, 54);
+            background-color: rgb(242, 194, 202);
+        }
+
+        .radio-div.selected {
+            border: 2px solid red;
+            background-color: rgb(242, 194, 202);
+            border-radius: 30px;
+            color: red;
+        }
+
+        .input {
+            display: none;
+        }
+
+        /* Place Cards (Boxes 5) */
+        .place {
+            display: none;
+            max-width: 1300px;
+            margin: 30px auto 60px auto;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .place.active {
+            display: flex;
+        }
+
+        .box5img {
+            border-radius: 15px;
+            height: 240px;
+            width: 265px;
+            box-shadow: 5px 5px 10px black;
+            transition: transform 0.3s;
+            object-fit: cover;
+            cursor: pointer;
+        }
+
+        .box5img:hover {
+            transform: scale(1.05);
+        }
+
+        .box5-p {
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 8px;
+            font-family: "Josefin Sans", sans-serif;
+        }
+
+        /* Box 6 (Why Book With Us) */
+        .box6 {
+            max-width: 1100px;
+            margin: 60px auto 40px auto;
+            font-size: 50px;
+            font-family: "Dosis", sans-serif;
+            font-weight: bold;
+            text-shadow: 3px 1px 5px black;
+            text-align: center;
+        }
+
+        .rotate-infinite {
+            display: inline-block;
+            color: red;
+            animation: spinY 2s linear infinite;
+        }
+
+        .b6-options {
+            margin: 40px auto;
+            max-width: 1100px;
+            display: flex;
+            gap: 30px;
+            font-size: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            font-weight: 600;
+        }
+
+        .b6-div {
+            flex: 1 1 180px;
+            min-width: 150px;
+            text-align: center;
+            line-height: 1.3;
+            font-weight: 400;
+        }
+
+        .b6-div i {
+            margin-bottom: 12px;
+        }
+
+        .b6-p {
+            font-size: 20px;
+            font-weight: 350;
+            line-height: 30px;
+            margin-top: 6px;
+            font-family: "Josefin Sans", sans-serif;
+        }
+
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            padding: 50px 20px;
+            font-family: "Dosis", sans-serif;
+            color: #ecf0f1;
+        }
+
+        /* Container for footer content */
+        footer .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            justify-content: space-between;
+        }
+
+        /* Footer sections */
+        footer .footer-section {
+            flex: 1 1 280px;
+            min-width: 250px;
+        }
+
+        footer h3 {
+            font-weight: 700;
+            font-size: 26px;
+            margin-bottom: 25px;
+            color: #e74c3c;
+        }
+
+        footer p,
+        footer ul {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #bdc3c7;
+        }
+
+        footer ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        footer ul li {
+            margin-bottom: 10px;
+        }
+
+        footer ul li a {
+            text-decoration: none;
+            color: #bdc3c7;
+            transition: color 0.3s;
+        }
+
+        footer ul li a:hover {
+            color: #e74c3c;
+        }
+
+        /* Newsletter form */
+        footer form {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        footer input[type="email"] {
+            flex: 1 1 170px;
+            padding: 12px 15px;
+            border-radius: 25px;
+            border: none;
+            font-size: 16px;
+            outline: none;
+            background-color: #34495e;
+            color: #ecf0f1;
+            transition: background-color 0.3s;
+        }
+
+        footer input[type="email"]:focus {
+            background-color: #3d566e;
+        }
+
+        footer button {
+            padding: 12px 25px;
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+
+        footer button:hover {
+            background-color: #c0392b;
+        }
+
+        /* Divider */
+        footer hr.divider {
+            max-width: 1200px;
+            margin: 50px auto;
+            border: 1px solid #34495e;
+            opacity: 0.4;
+            border-style: solid none;
+        }
+
+        /* Bottom footer area */
+        footer .bottom-footer {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+        }
+
+        /* Social media links */
+        footer .social-links {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        footer .social-links a {
+            color: #ecf0f1;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        footer .social-links a:hover {
+            color: #e74c3c;
+        }
+
+        footer .social-links i {
+            font-size: 28px;
+        }
+
+        /* Copyright */
+        footer .copyright {
+            margin-left: auto;
+            color: #bdc3c7;
+            font-weight: 400;
+        }
+
+        footer .copyright strong {
+            color: #e74c3c;
+        }
+
+        @keyframes spinY {
+            100% {
+                transform: rotateY(360deg);
+            }
+        }
+
+        /* Responsive Adjustments */
+
+        @media (max-width: 1024px) {
+            .navbar {
+                flex-direction: column;
+                align-items: center;
+                padding: 10px;
+                width: 95%;
+            }
+
+            ul.nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+                margin-left: 0;
+            }
+
+            .b3 {
+                flex-direction: column;
+                align-items: center;
+                margin-left: 0;
+            }
+
+            .card {
+                max-width: 95vw;
+                height: 300px;
+                margin-bottom: 20px;
+            }
+
+            .place {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .logo-text {
+                font-size: 30px;
+            }
+
+            .logo1 {
+                font-size: 35px;
+            }
+
+            .logo2 {
+                font-size: 20px;
+            }
+
+            .box6 {
+                font-size: 35px;
+                margin-left: 10px;
+            }
+
+            .trending-p {
+                font-size: 24px;
+            }
+
+            .b3img,
+            .box5img {
+                width: 100%;
+                height: auto;
+            }
+
+            footer .footer-section {
+                min-width: 100%;
+                margin-bottom: 40px;
+                text-align: center;
+            }
+
+            footer .bottom-footer {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .navbar {
+                padding: 10px;
+                justify-content: space-between;
+                position: relative;
+                width: 95%;
+            }
+
+            .logo-text {
+                font-size: 24px;
+                margin-left: 10px;
+            }
+
+            ul.nav-links {
+                display: none;
+                flex-direction: column;
+                gap: 0;
+                width: 100%;
+                background-color: white;
+                position: absolute;
+                top: 60px;
+                left: 0;
+                border-top: 1px solid #ccc;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                padding: 0;
+                margin-left: 0;
+                z-index: 1000;
+                max-height: calc(100vh - 60px);
+                overflow-y: auto;
+            }
+
+            ul.nav-links.active {
+                display: flex;
+            }
+
+            ul.nav-links li a {
+                padding: 15px;
+                font-size: 18px;
+                border-bottom: 1px solid #eee;
+                justify-content: flex-start;
+                flex-direction: row;
+                align-items: center;
+            }
+
+            ul.nav-links li a i {
+                margin-right: 10px;
+                font-size: 20px;
+            }
+
+            .nav-toggle {
+                display: block;
+            }
+
+            .center.bg {
+                font-size: 30px;
+                width: 95%;
+                min-height: 300px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="navbar" data-aos="fade-down" data-aos-duration="800">
+        <div class="logo-text">
+            <span class="logo1"><b>Go</b></span><span class="logo2">Vista</span>
+        </div>
+        <button class="nav-toggle" aria-label="toggle navigation">
+            <i class="fa fa-bars"></i>
+        </button>
+        <ul class="nav-links">
+            <li><a href=""><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href=""><i class="fa-solid fa-umbrella-beach"></i> Holidays</a></li>
+            <li><a href=""><i class="fa-solid fa-person-hiking"></i> Activities</a></li>
+            <li><a href=""><i class="fa-solid fa-bed"></i> Hotels</a></li>
+            <li><a href=""><i class="fa-solid fa-headphones"></i> Support</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="center bg" data-aos="fade-up" data-aos-duration="1000">
+        <div style="margin-top: 7%;"> Welcome to <span class="logo1"><b>Go</b></span><span class="logo2">Vista</span></div>
+        <form action="" onsubmit="this.action = this.city.value">
+            <select name="city" class="search" required>
+                <option value="">Where to next?...</option>
+                <option value="Pune.html">Pune</option>
+                <option value="Mumbai.html">Mumbai</option>
+                <option value="Hyderabad.html">Hyderabad</option>
+            </select>
+            <button class="button1" type="submit"><i class="fa-solid fa-plane-departure"></i></button>
+        </form>
+    </div>
+
+    <!-- Trending Section -->
+    <div class="trending-div" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+        <p class="trending-p">
+            <span class="trending-span">T</span>rending <span class="trending-span">H</span>ostspots
+            <i style="color: black;" class="fa-solid fa-plane"></i>
+        </p>
+        <p class="trending-subtitle">Top Picks Loved by Indian Travelers</p>
+        <div class="trending-cards">
+            <div class="card">
+                <img src="https://cdn.britannica.com/37/189837-050-F0AF383E/New-Delhi-India-War-Memorial-arch-Sir.jpg"
+                    alt="New Delhi" />
+                <p>New Delhi</p>
+            </div>
+            <div class="card">
+                <img src="https://www.andbeyond.com/wp-content/uploads/sites/5/Chhatrapati-Shivaji-Terminus-railway-station-mumbai.jpg"
+                    alt="Mumbai" />
+                <p>Mumbai</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Highlights Section (Box 3) -->
+    <div class="b3" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+        <div class="b3-div">
+            <img class="b3img" src="https://www.eyeonasia.gov.sg/images/india-selected/tamil-nadu-profile.jpg" alt="Tamil Nadu" />
+            <p class="absolute-p">Tamil Nadu</p>
+        </div>
+        <div class="b3-div">
+            <img class="b3img"
+                src="https://s7ap1.scene7.com/is/image/incredibleindia/hawa-mahal-jaipur-rajasthan-city-1-hero?qlt=82&ts=1742200253577"
+                alt="Rajasthan" />
+            <p class="absolute-p">Rajasthan</p>
+        </div>
+        <div class="b3-div">
+            <img class="b3img"
+                src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/46/bc/ed/hyderabad.jpg?w=1400&h=1400&s=1"
+                alt="Hyderabad" />
+            <p class="absolute-p">Hyderabad</p>
+        </div>
+    </div>
+
+    <!-- Travel Categories (Box 4) -->
+    <div class="box4-section" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
+        <p class="trending-p">
+            <span class="trending-span">Trip</span> Planned. <span class="trending-span">Fun</span> Loaded
+        </p>
+        <p class="subtext">Pack the vibe and explore the top destinations</p>
+        <div class="radio-div2">
+            <div class="radio-div selected" onclick="showSection('toys', this)">
+                <input class="input" type="radio" name="place" id="city" checked />
+                <i class="fa-solid fa-tree-city"></i>
+                <label for="city">City</label>
+            </div>
+            <div class="radio-div" onclick="showSection('cat', this)">
+                <input class="input" type="radio" name="place" id="Beach" />
+                <i class="fa-solid fa-volleyball"></i>
+                <label for="Beach">Beach</label>
+            </div>
+            <div class="radio-div" onclick="showSection('dog', this)">
+                <input class="input" type="radio" name="place" id="mountain" />
+                <i class="fa-solid fa-mountain"></i>
+                <label for="mountain">Mountains</label>
+            </div>
+            <div class="radio-div" onclick="showSection('groom', this)">
+                <input class="input" type="radio" name="place" id="food" />
+                <i class="fa-solid fa-burger"></i>
+                <label for="food">Food</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- City Places (Box 5) -->
+    <div id="toys" class="place active" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="800">
+        <div>
+            <img class="box5img"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Chandra_Mahal%2C_City_Palace%2C_Jaipur%2C_20191218_0951_9043.jpg/960px-Chandra_Mahal%2C_City_Palace%2C_Jaipur%2C_20191218_0951_9043.jpg"
+                alt="Jaipur" />
+            <p class="box5-p">Jaipur</p>
+        </div>
+        <div>
+            <img class="box5img" src="https://images.cnbctv18.com/wp-content/uploads/2018/08/pune.jpg" alt="Pune" />
+            <p class="box5-p">Pune</p>
+        </div>
+        <div>
+            <img class="box5img"
+                src="https://lp-cms-production.imgix.net/2019-06/9483508eeee2b78a7356a15ed9c337a1-bengaluru-bangalore.jpg?sharp=10&vib=20&w=1200&w=600&h=400"
+                alt="Bangalore" />
+            <p class="box5-p">Bangalore</p>
+        </div>
+        <div>
+            <img class="box5img" src="https://www.agoda.com/wp-content/uploads/2024/03/Chennai-India-scaled-e1710033849588.jpg"
+                alt="Chennai" />
+            <p class="box5-p">Chennai</p>
+        </div>
+        <div>
+            <img class="box5img"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Victoria_Memorial_By_Saprativa.jpg/960px-Victoria_Memorial_By_Saprativa.jpg"
+                alt="Kolkata" />
+            <p class="box5-p">Kolkata</p>
+        </div>
+    </div>
+
+    <!-- Beach Places -->
+    <div id="cat" class="place" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="900">
+        <div>
+            <img class="box5img"
+                src="https://content.r9cdn.net/rimg/dimg/e1/42/f5e37e20-city-61738-168bf6bab68.jpg?width=1366&height=768&xhint=1042&yhint=1172&crop=true"
+                alt="Anjuna" />
+            <p class="box5-p">Anjuna</p>
+        </div>
+        <div>
+            <img class="box5img"
+                src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdPgAt28nqBGI7PqxeTAUIuUqw1l1wNOvPIMuhmEBiKajfsoafVhGepuSJHmzPoNq31wWx2cW1BJk2ewZUcB7wPNcWFSA7Ww-8UXXzOtCUTc44UKlP6Zc_YpwDy8X_BIp_6qRl_Huqomw/s1600/The+stunning+cliff+beach+of+Kerala+at+Varkala.jpg"
+                alt="Varkala" />
+            <p class="box5-p">Varkala</p>
+        </div>
+        <div>
+            <img class="box5img"
+                src="https://cdn1.tripoto.com/media/filter/nl/img/2380291/Image/1708494971_2021_04_27.jpg.webp" alt="Utorda" />
+            <p class="box5-p">Utorda</p>
+        </div>
+        <div>
+            <img class="box5img"
+                src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/14/0b/5a/3f/lrm-export-20180210-210205.jpg?w=900&h=500&s=1"
+                alt="Bogmola" />
+            <p class="box5-p">Bogmola</p>
+        </div>
+        <div>
+            <img class="box5img" src="https://www.tourmyindia.com/states/tamilnadu/images/mahabalipuram-beach1-1.jpg"
+                alt="MahaBalipuram" />
+            <p class="box5-p">MahaBalipuram</p>
+        </div>
+    </div>
+
+    <!-- Mountain Places -->
+    <div id="dog" class="place" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="1000">
+        <div>
+            <img class="box5img"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsxXeQdIzmrjLfLNQixmeZvouLiCWpDiKWJw&s" alt="Shimla" />
+            <p class="box5-p">Shimla</p>
+        </div>
+        <div>
+            <img class="box5img"
+                src="https://s3.india.com/wp-content/uploads/2024/06/8-Eco-friendly-Travel-Places-To-Visit-In-Coorg.jpg"
+                alt="Coorg" />
+            <p class="box5-p">Coorg</p>
+        </div>
+        <div>
+            <img class="box5img"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEekNRxkSKhK2pkiGheNrTwsiR1YTQKXHFOA&s" alt="Darjeeling" />
+            <p class="box5-p">Darjeeling</p>
+        </div>
+        <div>
+            <img class="box5img" src="https://theleafmunnar.com/wp-content/uploads/2024/11/tea-gardens-munnar.jpg"
+                alt="Munnar" />
+            <p class="box5-p">Munnar</p>
+        </div>
+        <div>
+            <img class="box5img"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNhIlHtmuAA61lWOyAshziCWgslHM0P91d9A&s" alt="Pahalgam" />
+            <p class="box5-p">Pahalgam</p>
+        </div>
+    </div>
+
+    <!-- Food Places -->
+    <div id="groom" class="place" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="1100">
+        <div>
+            <img class="box5img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0FSJz1dIOmbA1sf8DRGMRZ4Y987YLALZZFA&s"
+                alt="Maharashtrian" />
+            <p class="box5-p">Maharashtrian</p>
+        </div>
+        <div>
+            <img class="box5img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-OyRJ87FrZSOkmq00yz4Wd96Tql4G6P41Gw&s" alt="Kerala" />
+            <p class="box5-p">Kerala</p>
+        </div>
+        <div>
+            <img class="box5img"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO08nDpaT2DD5JpPfVVIsZg_HX1FK0AMi7s_bxMUOhzXCJVOhBWofeTalLu_LyOfJqiiQ&usqp=CAU"
+                alt="Gujarati" />
+            <p class="box5-p">Gujarati</p>
+        </div>
+        <div>
+            <img class="box5img" src="https://upload.wikimedia.org/wikipedia/commons/5/51/The_delicious_Rajasthani_food.png"
+                alt="Rajasthani" />
+            <p class="box5-p">Rajasthani</p>
+        </div>
+        <div>
+            <img class="box5img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXaCXEJq-Gmeh14Iu5D_1_vI0e_YZKOyLJAQ&s" alt="Bengali" />
+            <p class="box5-p">Bengali</p>
+        </div>
+    </div>
+
+    <!-- Why Book With Us (Box 6) -->
+    <div>
+        <div class="box6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="1200">
+            Why <span class="rotate-infinite">Book</span> With Us
+            <i class="fa-solid fa-clipboard-question"></i>
+            <br /><br />
+        </div>
+        <div class="b6-options" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="1350">
+            <div class="b6-div">
+                <i class="fa-solid fa-bookmark" style="color: rgb(242, 157, 171)"></i><br />
+                Easy Booking <br />
+                <p class="b6-p">
+                    We offer easy and convenient <br />flight bookings with attractive <br />offers.
+                </p>
+            </div>
+            <div class="b6-div">
+                <i class="fa-solid fa-hand-holding-dollar" style="color: green"></i><br />
+                Lowest Price <br />
+                <p class="b6-p">
+                    We ensure low rates on hotel <br />reservation and on flight tickets.
+                </p>
+            </div>
+            <div class="b6-div">
+                <i class="fa-solid fa-rotate" style="color: red"></i><br />
+                Instant Refund<br />
+                <p class="b6-p">
+                    Get instant refunds <br />effortlessly on your travel <br />bookings with us.
+                </p>
+            </div>
+            <div class="b6-div">
+                <i class="fa-solid fa-headset" style="color: blue"></i><br />
+                24/7 Support <br />
+                <p class="b6-p">
+                    Get assistance 24/7 on any travel <br />related query. We are happy to assist you.
+                </p>
+            </div>
+            <div class="b6-div">
+                <i class="fa-solid fa-fire" style="color: firebrick"></i><br />
+                Exciting Deals<br />
+                <p class="b6-p">
+                    Enjoy exciting deals on flights, hotels, <br />buses, car rentals, and tour packages.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer data-aos="fade-up" data-aos-duration="1000" data-aos-delay="1500">
+        <div class="footer-container">
+            <!-- About GoVista -->
+            <section class="footer-section">
+                <h3>About GoVista</h3>
+                <p>Founded in 2000, GoVista is a leading Indian travel platform committed to providing excellent offers,
+                    competitive airfares, and seamless booking experiences. Our goal is to simplify travel planning and offer
+                    the best deals with no hidden fees.</p>
+                <p style="margin-top: 15px;">
+                    <strong>Office Address:</strong><br />
+                    123 Travel Street, Mumbai, Maharashtra, India - 400001
+                </p>
+                <p>
+                    <strong>Phone:</strong> +91-98765-43210<br />
+                    <strong>Email:</strong> support@govista.in
+                </p>
+            </section>
+
+            <!-- Quick Links -->
+            <section class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Holidays</a></li>
+                    <li><a href="#">Activities</a></li>
+                    <li><a href="#">Hotels</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms &amp; Conditions</a></li>
+                </ul>
+            </section>
+
+            <!-- Newsletter -->
+            <section class="footer-section">
+                <h3>Subscribe to Our Newsletter</h3>
+                <p>Get exclusive travel deals, latest offers, and updates delivered directly to your inbox.</p>
+                <form>
+                    <input type="email" placeholder="Enter your email" required />
+                    <button type="submit">Subscribe</button>
+                </form>
+            </section>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="bottom-footer">
+            <div class="social-links" aria-label="Social Media Links">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <div class="copyright">
+                &copy; 2025 <strong>GOVISTA PVT. LTD.</strong> All rights reserved.<br />
+                Designed with <span style="color: #e74c3c;">&#10084;</span> and passion for travel.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            once: true,
+        });
+        // Toggle navigation menu for hamburger on small screens
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Section toggle logic for places
+        function showSection(sectionId, element) {
+            // Hide all sections
+            document.getElementById('toys').classList.remove('active');
+            document.getElementById('cat').classList.remove('active');
+            document.getElementById('dog').classList.remove('active');
+            document.getElementById('groom').classList.remove('active');
+
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+
+            // Remove 'selected' class from all radio-divs
+            const allDivs = document.querySelectorAll('.radio-div');
+            allDivs.forEach(div => div.classList.remove('selected'));
+
+            // Add 'selected' class to clicked div
+            element.classList.add('selected');
+        }
+
+        // Hide all sections except 'toys' on page load
+        window.onload = function () {
+            document.getElementById('toys').classList.add('active');
+        };
+    </script>
+</body>
+
+</html>
